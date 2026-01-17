@@ -1,68 +1,46 @@
-# Welcome to your Lovable project
+# Welcome to DR.CHEMS 🧪
 
-## Project info
+## Project Info
 
-**URL**: https://lovable.dev/projects/333a1305-02ec-4d22-8c7c-fecedc761e39
+**Project Name:** DR.CHEMS – Laboratory Management System  
+**Live URL:** https://drchems.vercel.app/  
+*(replace with your actual deployed URL if different)*
 
-## How can I edit this code?
+DR.CHEMS is a modern web application designed to help college and institutional laboratories manage chemicals, equipment, stock levels, and lab operations efficiently.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## How Can I Edit This Code?
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/333a1305-02ec-4d22-8c7c-fecedc761e39) and start prompting.
+There are multiple ways to edit and improve the DR.CHEMS application.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+### 🔹 Use Your Preferred IDE (Local Development)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you prefer working locally:
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+#### Requirements
+- Node.js
+- npm  
+(Recommended installation via **nvm**)  
+https://github.com/nvm-sh/nvm#installing-and-updating
 
-Follow these steps:
+#### Steps
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
+# Step 1: Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# Step 2: Navigate to the project directory
+cd dr.chems
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Step 3: Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/333a1305-02ec-4d22-8c7c-fecedc761e39) and click on Share -> Publish.
 
 ## Can I connect a custom domain to my Lovable project?
 
